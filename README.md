@@ -10,8 +10,12 @@ Exercício – Requisitos do dia-a-dia
 Escolher uma situação cotidiana (planejar uma viagem, organizar uma festa, comprar um carro) e listem 3 “requisitos” dessa situação, classificando cada um como funcional (o que precisa acontecer) ou não funcional (como deve acontecer / restrição).
 
 Exercício – Requisitos do dia a dia
+
 Situação escolhida: Planejar uma viagem
 Requisito
+
 Reservar passagens e hospedagem.	Funcional
+
 Definir um roteiro de lugares para visitar.	Funcional
+
 A viagem deve respeitar um orçamento máximo de R$ 3.000.	Não funcional (restrição de custo)
