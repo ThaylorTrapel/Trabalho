@@ -1,1 +1,32 @@
 
+1
+
+Para saber se um requisito foi atendido, fazemos testes para verificar se o sistema funciona
+como foi solicitado. Se o requisito não estiver bem explicado, ele pode ser interpretado de formas diferentes pelo cliente,
+desenvolvedor ou testador. Por isso, é importante que seja claro e objetivo.
+
+2
+
+Requisitos funcionais:
+
+ O sistema deve permitir o cadastro de usuários.
+ O sistema deve mostrar os restaurantes disponíveis.
+ O sistema deve permitir adicionar produtos ao carrinho.
+ O sistema deve permitir acompanhar o pedido.
+
+
+3
+
+Sim eu ja utilizei um app que estava travando muito,Um aplicativo que trava ou é muito lento apresenta falha em um Requisito Não Funcional (RNF), na categoria de desempenho.
+Os RNFs são tão importantes quanto os RFs, porque um sistema pode funcionar, mas ser ruim de usar se for lento.
+
+4
+
+ Requisito                                                       Tipo              
+
+ O sistema deve permitir solicitar uma corrida.                 RF                
+ O sistema deve mostrar a localização do motorista.             RF                
+ O sistema deve permitir pagamento por cartão, PIX ou dinheiro. RF                
+ O sistema deve responder em até 2 segundos.                    RNF – Desempenho  
+ O sistema deve proteger os dados dos usuários.                 RNF – Segurança   
+ O sistema deve ser fácil de usar.                              RNF – Usabilidade 
